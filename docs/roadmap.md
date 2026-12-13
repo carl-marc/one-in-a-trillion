@@ -7,16 +7,17 @@ og_description: "Check out what the dev is working on!"
 
 
 # Roadmap
-**Last updated:** {{ "2026-05-26" | date: "%d %b %Y" }}
+**Last updated:** {{ "2026-12-13" | date: "%d %b %Y" }}
 
 The order of the roadmap, is the order that features are expected to be added to the game.
 
 
-## Multiplayer - Team Battle Mode
-Team Battle is already live but there might be a few extra features coming.
+## Multiplayer
+- Team Battle: players will be randomly put on a team each week, for a fairer and more interesting battle
+- Team Battle status shown on the main game screen
+- Monthly leaderboards based on Daily League positions
 
 
-## Nothing
-OiaT has entered it's final-iteration era. 
-
-There will be patch updates to keep the app up to date so it stays available on stores, servers working, etc.
+## General
+- Explore bringing back the reward timeline that used to be in Multiplayer, as a game-wide system
+- Explore de-cluttering the game screen and improving the general dragging gameplay
